@@ -1,0 +1,7 @@
+node_modules/
+!.env.example
+dist/
+build/
+coverage/
+*.log
+config.bat
